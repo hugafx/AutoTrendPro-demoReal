@@ -1,0 +1,23 @@
+{
+  "name": "AutoTrade Pro v2.4 \u2014 Dual Strategy Engine",
+  "short_name": "AutoTrade Pro",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "./",
+  "scope": "./",
+  "description": "Signal-only dual strategy market monitor using one live public market feed."
+}
